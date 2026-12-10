@@ -1,0 +1,186 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #faf7f2;
+  color: #222222;
+}
+img {
+  max-width: 100%;
+}
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background-color: #ffffff;
+  border-bottom: 2px solid #eeeeee;
+}
+.header-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffae00;
+  text-decoration: none;
+}
+nav ul {
+  display: flex;
+  gap: 24px;
+}
+nav a {
+  color: #222222;
+  text-decoration: none;
+}
+nav a:hover {
+  color: #0f6b5c;
+  text-decoration: underline;
+}
+.btn {
+  display: inline-block;
+  background-color: #f2a21d;
+  color: #222222;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: #ffb93f;
+}
+.banner {
+  background-color: #981eb3;
+  color: #ffffff;
+  padding: 80px 20px;
+}
+
+.banner-content {
+  max-width: 700px;
+  margin: 0 auto;
+  animation: slideUp 0.8s;
+}
+
+.banner h1 {
+  font-size: 40px;
+  margin: 0 0 12px;
+}
+
+.banner p {
+  font-size: 18px;
+  margin: 0 0 24px;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.listing {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.listing h2 {
+  font-size: 30px;
+  margin: 0 0 40px;
+  border-bottom: 4px solid #f2a21d;
+  display: inline-block;
+}
+
+.restaurant-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.restaurant-card {
+  width: 31%;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #dddddd;
+  transition: transform 0.3s;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-6px);
+}
+
+.image-box {
+  position: relative;
+}
+
+.image-box img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.badge {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  background-color: #d6452f;
+  color: #ffffff;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+.info {
+  padding: 16px 20px;
+}
+.info h3 {
+  margin: 0 0 4px;
+}
+.info p {
+  margin: 0 0 12px;
+  color: #666666;
+}
+.info .meta {
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid #eeeeee;
+  color: #222222;
+  font-weight: bold;
+}
+@media (max-width: 992px) {
+  .restaurant-card {
+    width: 47%;
+  }
+}
+@media (max-width: 767px) {
+  .header-container {
+    flex-direction: column;
+    gap: 12px;
+  }
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 20px;
+  }
+  .restaurant-card {
+    width: 100%;
+  }
+  .banner h1 {
+    font-size: 30px;
+  }
+}
